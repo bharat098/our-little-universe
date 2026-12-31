@@ -1,0 +1,414 @@
+{
+  "generated": "2026-12-31T01:29:53.510Z",
+  "months": [
+    {
+      "name": "January",
+      "number": 1,
+      "collections": [
+        {
+          "name": "Pundichery",
+          "media": [
+            {
+              "id": "SmFudWFyeS9QdW5k",
+              "filename": "pondy 1.JPG",
+              "path": "January/Pundichery/pondy 1.JPG",
+              "url": "photos/January/Pundichery/pondy%201.JPG",
+              "thumbnailUrl": "photos/January/Pundichery/pondy%201.JPG",
+              "type": "image",
+              "month": "January",
+              "monthNumber": 1,
+              "collection": "Pundichery",
+              "alt": "pondy 1"
+            },
+            {
+              "id": "SmFudWFyeS9QdW5k",
+              "filename": "pondy 2.jpg",
+              "path": "January/Pundichery/pondy 2.jpg",
+              "url": "photos/January/Pundichery/pondy%202.jpg",
+              "thumbnailUrl": "photos/January/Pundichery/pondy%202.jpg",
+              "type": "image",
+              "month": "January",
+              "monthNumber": 1,
+              "collection": "Pundichery",
+              "alt": "pondy 2"
+            },
+            {
+              "id": "SmFudWFyeS9QdW5k",
+              "filename": "pondy 3.jpg",
+              "path": "January/Pundichery/pondy 3.jpg",
+              "url": "photos/January/Pundichery/pondy%203.jpg",
+              "thumbnailUrl": "photos/January/Pundichery/pondy%203.jpg",
+              "type": "image",
+              "month": "January",
+              "monthNumber": 1,
+              "collection": "Pundichery",
+              "alt": "pondy 3"
+            },
+            {
+              "id": "SmFudWFyeS9QdW5k",
+              "filename": "IMG_1675.MOV",
+              "path": "January/Pundichery/videos/IMG_1675.MOV",
+              "url": "photos/January/Pundichery/videos/IMG_1675.MOV",
+              "thumbnailUrl": "photos/January/Pundichery/videos/IMG_1675.MOV",
+              "type": "video",
+              "month": "January",
+              "monthNumber": 1,
+              "collection": "Pundichery/videos",
+              "alt": "IMG 1675"
+            },
+            {
+              "id": "SmFudWFyeS9QdW5k",
+              "filename": "IMG_7396.MOV",
+              "path": "January/Pundichery/videos/IMG_7396.MOV",
+              "url": "photos/January/Pundichery/videos/IMG_7396.MOV",
+              "thumbnailUrl": "photos/January/Pundichery/videos/IMG_7396.MOV",
+              "type": "video",
+              "month": "January",
+              "monthNumber": 1,
+              "collection": "Pundichery/videos",
+              "alt": "IMG 7396"
+            }
+          ],
+          "specialType": "pondicherry"
+        }
+      ],
+      "media": [
+        {
+          "id": "SmFudWFyeS9qYW4g",
+          "filename": "jan 1st darshan.jpg",
+          "path": "January/jan 1st darshan.jpg",
+          "url": "photos/January/jan%201st%20darshan.jpg",
+          "thumbnailUrl": "photos/January/jan%201st%20darshan.jpg",
+          "type": "image",
+          "month": "January",
+          "monthNumber": 1,
+          "collection": null,
+          "alt": "jan 1st darshan"
+        }
+      ],
+      "hasMedia": true
+    },
+    {
+      "name": "February",
+      "number": 2,
+      "collections": [],
+      "media": [],
+      "hasMedia": false
+    },
+    {
+      "name": "March",
+      "number": 3,
+      "collections": [],
+      "media": [
+        {
+          "id": "TWFyY2gvaG9saS5K",
+          "filename": "holi.JPG",
+          "path": "March/holi.JPG",
+          "url": "photos/March/holi.JPG",
+          "thumbnailUrl": "photos/March/holi.JPG",
+          "type": "image",
+          "month": "March",
+          "monthNumber": 3,
+          "collection": null,
+          "alt": "holi"
+        }
+      ],
+      "hasMedia": true
+    },
+    {
+      "name": "April",
+      "number": 4,
+      "collections": [],
+      "media": [
+        {
+          "id": "QXByaWwvSU1HXzI0",
+          "filename": "IMG_2471.JPG",
+          "path": "April/IMG_2471.JPG",
+          "url": "photos/April/IMG_2471.JPG",
+          "thumbnailUrl": "photos/April/IMG_2471.JPG",
+          "type": "image",
+          "month": "April",
+          "monthNumber": 4,
+          "collection": null,
+          "alt": "IMG 2471"
+        }
+      ],
+      "hasMedia": true
+    },
+    {
+      "name": "May",
+      "number": 5,
+      "collections": [
+        {
+          "name": "Amrita Birthday",
+          "media": [
+            {
+              "id": "TWF5L0Ftcml0YSBC",
+              "filename": "birthday 1.jpeg",
+              "path": "May/Amrita Birthday/birthday 1.jpeg",
+              "url": "photos/May/Amrita%20Birthday/birthday%201.jpeg",
+              "thumbnailUrl": "photos/May/Amrita%20Birthday/birthday%201.jpeg",
+              "type": "image",
+              "month": "May",
+              "monthNumber": 5,
+              "collection": "Amrita Birthday",
+              "alt": "birthday 1"
+            },
+            {
+              "id": "TWF5L0Ftcml0YSBC",
+              "filename": "birthday 2.jpeg",
+              "path": "May/Amrita Birthday/birthday 2.jpeg",
+              "url": "photos/May/Amrita%20Birthday/birthday%202.jpeg",
+              "thumbnailUrl": "photos/May/Amrita%20Birthday/birthday%202.jpeg",
+              "type": "image",
+              "month": "May",
+              "monthNumber": 5,
+              "collection": "Amrita Birthday",
+              "alt": "birthday 2"
+            },
+            {
+              "id": "TWF5L0Ftcml0YSBC",
+              "filename": "birthday 3.jpeg",
+              "path": "May/Amrita Birthday/birthday 3.jpeg",
+              "url": "photos/May/Amrita%20Birthday/birthday%203.jpeg",
+              "thumbnailUrl": "photos/May/Amrita%20Birthday/birthday%203.jpeg",
+              "type": "image",
+              "month": "May",
+              "monthNumber": 5,
+              "collection": "Amrita Birthday",
+              "alt": "birthday 3"
+            }
+          ],
+          "specialType": "birthday-hers"
+        }
+      ],
+      "media": [],
+      "hasMedia": true
+    },
+    {
+      "name": "June",
+      "number": 6,
+      "collections": [],
+      "media": [],
+      "hasMedia": false
+    },
+    {
+      "name": "July",
+      "number": 7,
+      "collections": [],
+      "media": [],
+      "hasMedia": false
+    },
+    {
+      "name": "August",
+      "number": 8,
+      "collections": [
+        {
+          "name": "Bharat birthday",
+          "media": [
+            {
+              "id": "QXVndXN0L0JoYXJh",
+              "filename": "birthday 1.jpeg",
+              "path": "August/Bharat birthday/birthday 1.jpeg",
+              "url": "photos/August/Bharat%20birthday/birthday%201.jpeg",
+              "thumbnailUrl": "photos/August/Bharat%20birthday/birthday%201.jpeg",
+              "type": "image",
+              "month": "August",
+              "monthNumber": 8,
+              "collection": "Bharat birthday",
+              "alt": "birthday 1"
+            },
+            {
+              "id": "QXVndXN0L0JoYXJh",
+              "filename": "birthday 2.jpeg",
+              "path": "August/Bharat birthday/birthday 2.jpeg",
+              "url": "photos/August/Bharat%20birthday/birthday%202.jpeg",
+              "thumbnailUrl": "photos/August/Bharat%20birthday/birthday%202.jpeg",
+              "type": "image",
+              "month": "August",
+              "monthNumber": 8,
+              "collection": "Bharat birthday",
+              "alt": "birthday 2"
+            }
+          ],
+          "specialType": "birthday-mine"
+        }
+      ],
+      "media": [
+        {
+          "id": "QXVndXN0L0lNR18z",
+          "filename": "IMG_3341.JPG",
+          "path": "August/IMG_3341.JPG",
+          "url": "photos/August/IMG_3341.JPG",
+          "thumbnailUrl": "photos/August/IMG_3341.JPG",
+          "type": "image",
+          "month": "August",
+          "monthNumber": 8,
+          "collection": null,
+          "alt": "IMG 3341"
+        }
+      ],
+      "hasMedia": true
+    },
+    {
+      "name": "September",
+      "number": 9,
+      "collections": [],
+      "media": [
+        {
+          "id": "U2VwdGVtYmVyLzkx",
+          "filename": "91d901d7-b203-4aba-97c2-19ac54b3d7ed.jpg",
+          "path": "September/91d901d7-b203-4aba-97c2-19ac54b3d7ed.jpg",
+          "url": "photos/September/91d901d7-b203-4aba-97c2-19ac54b3d7ed.jpg",
+          "thumbnailUrl": "photos/September/91d901d7-b203-4aba-97c2-19ac54b3d7ed.jpg",
+          "type": "image",
+          "month": "September",
+          "monthNumber": 9,
+          "collection": null,
+          "alt": "91d901d7 b203 4aba 97c2 19ac54b3d7ed"
+        },
+        {
+          "id": "U2VwdGVtYmVyL0lN",
+          "filename": "IMG_3623.JPG",
+          "path": "September/IMG_3623.JPG",
+          "url": "photos/September/IMG_3623.JPG",
+          "thumbnailUrl": "photos/September/IMG_3623.JPG",
+          "type": "image",
+          "month": "September",
+          "monthNumber": 9,
+          "collection": null,
+          "alt": "IMG 3623"
+        },
+        {
+          "id": "U2VwdGVtYmVyL0lN",
+          "filename": "IMG_3712.JPG",
+          "path": "September/IMG_3712.JPG",
+          "url": "photos/September/IMG_3712.JPG",
+          "thumbnailUrl": "photos/September/IMG_3712.JPG",
+          "type": "image",
+          "month": "September",
+          "monthNumber": 9,
+          "collection": null,
+          "alt": "IMG 3712"
+        },
+        {
+          "id": "U2VwdGVtYmVyL1BI",
+          "filename": "PHOTO-2026-09-16-03-25-01.jpg",
+          "path": "September/PHOTO-2026-09-16-03-25-01.jpg",
+          "url": "photos/September/PHOTO-2026-09-16-03-25-01.jpg",
+          "thumbnailUrl": "photos/September/PHOTO-2026-09-16-03-25-01.jpg",
+          "type": "image",
+          "month": "September",
+          "monthNumber": 9,
+          "collection": null,
+          "alt": "PHOTO 2026 09 16 03 25 01"
+        }
+      ],
+      "hasMedia": true
+    },
+    {
+      "name": "October",
+      "number": 10,
+      "collections": [],
+      "media": [
+        {
+          "id": "T2N0b2Jlci9JTUdf",
+          "filename": "IMG_3863.JPG",
+          "path": "October/IMG_3863.JPG",
+          "url": "photos/October/IMG_3863.JPG",
+          "thumbnailUrl": "photos/October/IMG_3863.JPG",
+          "type": "image",
+          "month": "October",
+          "monthNumber": 10,
+          "collection": null,
+          "alt": "IMG 3863"
+        },
+        {
+          "id": "T2N0b2Jlci9JTUdf",
+          "filename": "IMG_3892.JPG",
+          "path": "October/IMG_3892.JPG",
+          "url": "photos/October/IMG_3892.JPG",
+          "thumbnailUrl": "photos/October/IMG_3892.JPG",
+          "type": "image",
+          "month": "October",
+          "monthNumber": 10,
+          "collection": null,
+          "alt": "IMG 3892"
+        }
+      ],
+      "hasMedia": true
+    },
+    {
+      "name": "November",
+      "number": 11,
+      "collections": [
+        {
+          "name": "Diwali",
+          "media": [
+            {
+              "id": "Tm92ZW1iZXIvRGl3",
+              "filename": "PHOTO-2026-11-09-23-31-46.jpg",
+              "path": "November/Diwali/PHOTO-2026-11-09-23-31-46.jpg",
+              "url": "photos/November/Diwali/PHOTO-2026-11-09-23-31-46.jpg",
+              "thumbnailUrl": "photos/November/Diwali/PHOTO-2026-11-09-23-31-46.jpg",
+              "type": "image",
+              "month": "November",
+              "monthNumber": 11,
+              "collection": "Diwali",
+              "alt": "PHOTO 2026 11 09 23 31 46"
+            },
+            {
+              "id": "Tm92ZW1iZXIvRGl3",
+              "filename": "PHOTO-2026-11-09-23-32-11.jpg",
+              "path": "November/Diwali/PHOTO-2026-11-09-23-32-11.jpg",
+              "url": "photos/November/Diwali/PHOTO-2026-11-09-23-32-11.jpg",
+              "thumbnailUrl": "photos/November/Diwali/PHOTO-2026-11-09-23-32-11.jpg",
+              "type": "image",
+              "month": "November",
+              "monthNumber": 11,
+              "collection": "Diwali",
+              "alt": "PHOTO 2026 11 09 23 32 11"
+            }
+          ],
+          "specialType": "diwali"
+        }
+      ],
+      "media": [],
+      "hasMedia": true
+    },
+    {
+      "name": "December",
+      "number": 12,
+      "collections": [],
+      "media": [
+        {
+          "id": "RGVjZW1iZXIvSU1H",
+          "filename": "IMG_2317.jpg",
+          "path": "December/IMG_2317.jpg",
+          "url": "photos/December/IMG_2317.jpg",
+          "thumbnailUrl": "photos/December/IMG_2317.jpg",
+          "type": "image",
+          "month": "December",
+          "monthNumber": 12,
+          "collection": null,
+          "alt": "IMG 2317"
+        },
+        {
+          "id": "RGVjZW1iZXIvSU1H",
+          "filename": "IMG_2354.jpg",
+          "path": "December/IMG_2354.jpg",
+          "url": "photos/December/IMG_2354.jpg",
+          "thumbnailUrl": "photos/December/IMG_2354.jpg",
+          "type": "image",
+          "month": "December",
+          "monthNumber": 12,
+          "collection": null,
+          "alt": "IMG 2354"
+        }
+      ],
+      "hasMedia": true
+    }
+  ],
+  "totalImages": 22,
+  "totalVideos": 2
+}
