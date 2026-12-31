@@ -1,0 +1,7 @@
+node_modules/
+dist/
+public/photos/
+public/media-manifest.json
+.DS_Store
+*.local
+server/
